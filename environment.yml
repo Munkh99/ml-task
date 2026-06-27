@@ -1,4 +1,4 @@
-name: khan-task
+name: ml-task
 channels:
   - conda-forge
   - defaults
